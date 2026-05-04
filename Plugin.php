@@ -17,7 +17,7 @@ use Widget\Options;
  * @package TypechoUpyunToken
  * @author Sky1Wu
  * @version 1.0.0
- * @link https://help.upyun.com/knowledge-base/cdn-token-limite/
+ * @link https://github.com/sky1wu/TypechoUpyunToken
  */
 class Plugin implements PluginInterface
 {

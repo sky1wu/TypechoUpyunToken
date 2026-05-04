@@ -2,6 +2,8 @@
 
 Typecho 1.3.0 插件：为又拍云 CDN 图片资源自动追加 Token 防盗链参数。
 
+项目仓库：https://github.com/sky1wu/TypechoUpyunToken
+
 插件会在前台最终 HTML 输出阶段扫描图片 URL，只处理配置在白名单里的 CDN 域名，并按又拍云 Token 防盗链算法生成 `_upt` 参数：
 
 ```text
@@ -44,6 +46,10 @@ usr/plugins/TypechoUpyunToken/
 php -l Plugin.php
 php tests/transform.php
 ```
+
+## 协议
+
+MIT License
 
 ## 参考
 
